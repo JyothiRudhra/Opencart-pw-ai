@@ -13,9 +13,9 @@ test.describe('FakeStore JSON Schema Validation API Tests', () => {
     // ---------------------------------------------------------
 
     const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
-    const PRODUCT_ID = Number(process.env.PRODUCT_ID ?? 1);
-    const USER_ID = Number(process.env.USER_ID ?? 1);
-    const CART_ID = Number(process.env.CART_ID ?? 1);
+    const PRODUCT_ID = Number(process.env.PRODUCT_ID || 1);
+    const USER_ID = Number(process.env.USER_ID || 1);
+    const CART_ID = Number(process.env.CART_ID || 1);
     const ajv = new Ajv({ allErrors: true });
 
     // ---------------------------------------------------------

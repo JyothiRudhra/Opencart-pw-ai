@@ -11,8 +11,8 @@ test.describe('FakeStore Products API Tests', () => {
     // ---------------------------------------------------------
 
     const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
-    const PRODUCT_ID = Number(process.env.PRODUCT_ID ?? 1);
-    const LIMIT = Number(process.env.LIMIT ?? 3);
+    const PRODUCT_ID = Number(process.env.PRODUCT_ID || 1);
+    const LIMIT = Number(process.env.LIMIT || 3);
     const CATEGORY = 'electronics';
 
     // ---------------------------------------------------------
